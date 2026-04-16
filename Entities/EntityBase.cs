@@ -6,9 +6,10 @@
         public DateTime? RemovedAt { get; set; }
         public DateTime CreatedAt { get; set; }
 
-        public EntityBase() 
+        public EntityBase()
         {
             Id = Guid.NewGuid();
+            CreatedAt = DateTime.UtcNow;
         }
     }
 }

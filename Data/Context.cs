@@ -1,5 +1,6 @@
 using Microsoft.EntityFrameworkCore;
-using UniBet.Entities;
+using UniBet.Entities.Games;
+using UniBet.Entities.Users;
 
 namespace UniBet.Data
 {
